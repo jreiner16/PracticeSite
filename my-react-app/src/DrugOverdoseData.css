@@ -1,0 +1,295 @@
+.drug-overdose-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 2rem;
+  color: rgba(255, 255, 255, 0.87);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid rgba(100, 108, 255, 0.3);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin: 0 0 0.5rem 0;
+  background: linear-gradient(135deg, #646cff 0%, #535bf2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.loading-container,
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  gap: 1rem;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid rgba(100, 108, 255, 0.2);
+  border-top-color: #646cff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.filters-section {
+  background: rgba(26, 26, 26, 0.6);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+}
+
+.filters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.filter-group label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.filter-group input,
+.filter-group select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid rgba(100, 108, 255, 0.3);
+  background-color: rgba(26, 26, 26, 0.8);
+  color: rgba(255, 255, 255, 0.87);
+  font-size: 0.95rem;
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.filter-group input:focus,
+.filter-group select:focus {
+  outline: none;
+  border-color: #646cff;
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+}
+
+.search-input {
+  width: 100%;
+}
+
+.clear-filters-btn {
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.2rem;
+  background: linear-gradient(135deg, #646cff 0%, #535bf2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.clear-filters-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(100, 108, 255, 0.4);
+}
+
+.results-info {
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 108, 255, 0.2);
+  text-align: center;
+}
+
+.results-info p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+}
+
+.table-container {
+  background: rgba(26, 26, 26, 0.6);
+  border-radius: 12px;
+  padding: 1.5rem;
+  overflow-x: auto;
+  border: 1px solid rgba(100, 108, 255, 0.2);
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.data-table thead {
+  background: rgba(100, 108, 255, 0.1);
+  position: sticky;
+  top: 0;
+}
+
+.data-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  border-bottom: 2px solid rgba(100, 108, 255, 0.3);
+}
+
+.data-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.data-table th.sortable:hover {
+  background-color: rgba(100, 108, 255, 0.2);
+}
+
+.data-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid rgba(100, 108, 255, 0.1);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.data-table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.data-table tbody tr:hover {
+  background-color: rgba(100, 108, 255, 0.1);
+}
+
+.unit-cell {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.6);
+  max-width: 200px;
+}
+
+.estimate-cell {
+  font-weight: 600;
+  color: #646cff;
+  text-align: right;
+}
+
+.table-footer {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(100, 108, 255, 0.2);
+  text-align: center;
+}
+
+.table-footer p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .drug-overdose-container {
+    padding: 1rem;
+  }
+
+  .header h1 {
+    font-size: 1.8rem;
+  }
+
+  .filters-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .data-table {
+    font-size: 0.8rem;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 0.5rem;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .drug-overdose-container {
+    color: #213547;
+  }
+
+  .header h1 {
+    background: linear-gradient(135deg, #646cff 0%, #535bf2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .subtitle {
+    color: rgba(33, 53, 71, 0.6);
+  }
+
+  .filters-section,
+  .table-container {
+    background: rgba(249, 249, 249, 0.8);
+    border-color: rgba(100, 108, 255, 0.3);
+  }
+
+  .filter-group label {
+    color: rgba(33, 53, 71, 0.7);
+  }
+
+  .filter-group input,
+  .filter-group select {
+    background-color: white;
+    color: #213547;
+    border-color: rgba(100, 108, 255, 0.3);
+  }
+
+  .results-info p {
+    color: rgba(33, 53, 71, 0.7);
+  }
+
+  .data-table thead {
+    background: rgba(100, 108, 255, 0.1);
+  }
+
+  .data-table th {
+    color: rgba(33, 53, 71, 0.9);
+    border-bottom-color: rgba(100, 108, 255, 0.3);
+  }
+
+  .data-table td {
+    color: rgba(33, 53, 71, 0.8);
+    border-bottom-color: rgba(100, 108, 255, 0.15);
+  }
+
+  .data-table tbody tr:hover {
+    background-color: rgba(100, 108, 255, 0.08);
+  }
+
+  .unit-cell {
+    color: rgba(33, 53, 71, 0.6);
+  }
+
+  .table-footer p {
+    color: rgba(33, 53, 71, 0.6);
+  }
+}
+
